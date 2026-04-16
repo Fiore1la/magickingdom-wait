@@ -1,4 +1,5 @@
-import streamlit as st
-import plotly.graph_objects as go
-import streamlit as st
-import base64
+streamlit
+plotly
+pandas
+requests
+streamlit-plotly-events
